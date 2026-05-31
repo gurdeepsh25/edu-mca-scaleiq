@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #ffffff;
+  --foreground: #262626;
+
+  --primary: #0f766e;
+  --primary-hover: #115e59;
+
+  --border: #e5e5e5;
+  --muted: #737373;
+
+  --card: #fafafa;
+  --card-foreground: #262626;
+
+  --danger: #dc2626;
+  --success: #16a34a;
+  --warning: #d97706;
+}
+
+.dark {
+  --background: #171717;
+  --foreground: #fafafa;
+
+  --primary: #14b8a6;
+  --primary-hover: #2dd4bf;
+
+  --border: #404040;
+  --muted: #a3a3a3;
+
+  --card: #262626;
+  --card-foreground: #fafafa;
+
+  --danger: #ef4444;
+  --success: #22c55e;
+  --warning: #f59e0b;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+}
+
+/* Scrollbar Hide */
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
